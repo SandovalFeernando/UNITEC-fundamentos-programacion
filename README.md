@@ -1,1 +1,1 @@
-# UNITEC-fundamentos-programacion
+# UNITEC-fundamentos_matemáticos
