@@ -15,4 +15,10 @@ Repositorio académico con ejercicios, demostraciones y scripts desarrollados du
 ├── geometria-analitica-2d/
 └── logica-programacion/
     ├── Ejercicio_Ley_de_De_Morgan.pdf
-    └── filtro_de_morgan.py
+    └── filtro_de_morgan.py 
+````
+## Herramientas utilizadas
+* **Python**
+* **LaTeX / PDF**
+* **GeoGebra**
+
